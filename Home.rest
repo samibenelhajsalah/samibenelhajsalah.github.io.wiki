@@ -6,3 +6,8 @@ tu peux regarder le template de Julia, il est pas mal
 https://julia-users-paris.github.io/workshop/fr/
 https://julia-users-paris.github.io/
 https://github.com/julia-users-paris/julia-users-paris.github.io/blob/master/index.html 
+
+
+pour le chatbot:
+- https://vinayak-09.github.io/ 
+- modèle skills: https://vivek9patel.github.io/
