@@ -1,0 +1,33 @@
+voir (https://github.com/angeluriot/Portfolio/blob/master/js/skills.js)
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ma page HTML avec du JavaScript</title>
+</head>
+<body>
+    <h1>Exemple</h1>
+    <script>
+        // Ton code JavaScript ici
+        console.log('Hello, JavaScript!');
+    </script>
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Ma page HTML avec du JavaScript</title>
+    <script src="chemin/vers/ton/fichier.js"></script>
+</head>
+<body>
+    <h1>Exemple</h1>
+</body>
+</html>
+
+Dans l'option 1, le code JavaScript est écrit directement à l'intérieur de la balise <script> située dans le corps de la page HTML. Cela fonctionne bien pour les petits morceaux de code.
+
+Dans l'option 2, le code JavaScript est dans un fichier externe avec l'extension .js. Tu dois spécifier le chemin relatif ou absolu vers le fichier JavaScript en utilisant l'attribut src de la balise <script>. Cette méthode est préférable lorsque tu as un code JavaScript plus volumineux ou que tu veux réutiliser le même code sur plusieurs pages HTML.
+
+Note : L'ordre d'inclusion des fichiers JavaScript est important. Si tu inclus du code JavaScript qui dépend d'une bibliothèque ou d'un autre fichier JavaScript, assure-toi d'inclure ces fichiers dans le bon ordre.
